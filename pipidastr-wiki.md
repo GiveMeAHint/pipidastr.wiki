@@ -8,7 +8,7 @@
 5. Филенева Кристина Андреевна
 
 ## Ссылка на Epic:
-[Epic](url)
+[Epic](https://github.com/GiveMeAHint/pipidastr/issues/1)
 
 ## Ссылка на Story:
-[Story](url)
+[Story](https://github.com/GiveMeAHint/pipidastr/issues/2)
